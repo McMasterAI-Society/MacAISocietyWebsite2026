@@ -1,21 +1,19 @@
-import aidenImg from '../assets/Team/Aiden Robinson.jpeg';
-import allyImg from '../assets/Team/Ally Hernandez 01.jpeg';
-import andresImg from '../assets/Team/AndresRojas.jpeg';
-import connorImg from '../assets/Team/Connor Usaty 02.jpeg';
-import fatimaImg from '../assets/Team/Fatima Malik.jpg';
-import iainImg from '../assets/Team/Iain Macdonald.jpeg';
-import leonImg from '../assets/Team/Leon Yao.jpeg';
-import jodieImg from '../assets/Team/LobanaJodie.jpeg';
-import megannImg from '../assets/Team/Megann Nkenglack.jpeg';
-import nicoleImg from '../assets/Team/Nicole Sorokin 01.jpeg';
-import rituImg from '../assets/Team/Ritu Grewal.jpg';
-import sebastianImg from '../assets/Team/SebastianMaurice.jpeg';
-import tamillaImg from '../assets/Team/Tamilla Zeynalova.jpeg';
-import tiyaImg from '../assets/Team/Tiya Jathan 02.jpeg';
-import calderImg from '../assets/Team/CalderSmith.jpg';
-import marcoImg from '../assets/Team/MarcoDava.png';
-import danielImg from '../assets/Team/DanielNguyen.png';
-import jackImg from '../assets/Team/JackEaston.jpg';
+// Executive team 2026-2027
+import iainImg from '@/assets/Team/Iain MacDonald 2026.jpg';
+import fatimaImg from '@/assets/Team/Fatima Malik 2026.jpg';
+import tamillaImg from '@/assets/Team/Tamilla Zeynalova 2026.jpg';
+import sanjnaImg from '@/assets/Team/Sanjna Banda 2026.jpg';
+import naayaImg from '@/assets/Team/Naaya Patel 2026.jpg';
+import anshikaImg from '@/assets/Team/Anshika Patel 2026.jpg';
+import tiyaImg from '@/assets/Team/Tiya Jathan 2026.jpg';
+import kellyImg from '@/assets/Team/Kelly Dang 2026.jpg';
+import danielImg from '@/assets/Team/Daniel Nguyen 2026.jpg';
+import jackImg from '@/assets/Team/Jack Easton 2026.jpg';
+
+// Advisory board
+import jodieImg from '@/assets/Team/LobanaJodie.jpeg';
+import sebastianImg from '@/assets/Team/SebastianMaurice.jpeg';
+import andresImg from '@/assets/Team/AndresRojas.jpeg';
 import andreaImg from '@/assets/Team/Andrea Oliver.jpg';
 import cyrusImg from '@/assets/Team/Cyrus Tehrani.jpg';
 
@@ -34,21 +32,16 @@ export interface AdvisoryBoardMember {
 }
 
 export const EXEC_TEAM: TeamMember[] = [
-  { name: 'Connor Usaty', role: 'Co-President', image: connorImg },
-  { name: 'Aiden Robinson', role: 'Co-President', image: aidenImg },
-  { name: 'Nicole Sorokin', role: 'President MacHacks', image: nicoleImg },
-  { name: 'Ally Hernandez', role: 'VP Marketing', image: allyImg },
-  { name: 'Ritu Grewal', role: 'VP Finance', image: rituImg },
-  { name: 'Leon Yao', role: 'Co-VP Logistics', image: leonImg },
-  { name: 'Megann Nkenglack', role: 'Co-VP Logistics', image: megannImg },
-  { name: 'Iain MacDonald', role: 'VP Technical', image: iainImg },
-  { name: 'Tiya Jathan', role: 'Director of Partnerships', image: tiyaImg },
-  { name: 'Calder Smith', role: 'VP Partnerships', image: calderImg },
-  { name: 'Tamilla Zeynalova', role: 'Director of Education', image: tamillaImg },
-  { name: 'Fatima Malik', role: 'Director of Attendee Relations', image: fatimaImg },
-  { name: 'Marco Dava', role: 'Web Development Lead', image: marcoImg },
-  { name: 'Daniel Nguyen', role: 'Web Developer', image: danielImg },
-  { name: 'Jack Easton', role: 'Quality Assurance', image: jackImg },
+  { name: 'Iain MacDonald', role: 'President', image: iainImg },
+  { name: 'Fatima Malik', role: 'Co-President MacHacks', image: fatimaImg },
+  { name: 'Tamilla Zeynalova', role: 'Co-President MacHacks', image: tamillaImg },
+  { name: 'Sanjna Banda', role: 'VP Marketing', image: sanjnaImg },
+  { name: 'Naaya Patel', role: 'VP Finance', image: naayaImg },
+  { name: 'Anshika Patel', role: 'VP Logistics', image: anshikaImg },
+  { name: 'Tiya Jathan', role: 'VP Partnerships', image: tiyaImg },
+  { name: 'Kelly Dang', role: 'Director of Education', image: kellyImg },
+  { name: 'Jack Easton', role: 'Co-Director of Web Development', image: jackImg },
+  { name: 'Daniel Nguyen', role: 'Co-Director of Web Development', image: danielImg },
 ];
 
 export const ADVISORY_BOARD: AdvisoryBoardMember[] = [

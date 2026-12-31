@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-30T13:57:59.890Z",
+  "syncedAt": "2026-12-31T14:13:09.362Z",
   "orgs": [
     "McMasterAI-Society",
     "McMasterAI"
@@ -9,13 +9,13 @@
     {
       "id": "1468008595",
       "name": "EtudeEngine",
-      "description": "Personalized piano practice, composed for you.",
-      "language": "Other",
+      "description": "A research project asking: \"how can build an epic system for piano practice?\"",
+      "language": "Python",
       "topics": [],
       "stars": 0,
       "forks": 0,
       "year": 2027,
-      "updatedAt": "2026-11-22T21:33:40Z",
+      "updatedAt": "2026-12-31T04:07:12Z",
       "url": "https://github.com/McMasterAI-Society/EtudeEngine",
       "homepage": null,
       "org": "McMasterAI-Society",
